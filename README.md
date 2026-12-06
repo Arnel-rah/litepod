@@ -190,6 +190,14 @@ Litepod works with any Docker image, but comes with optimized templates for:
 
 ## 🔒 Security & Privacy
 
+The current launcher requires `LITEPOD_PASSWORD` to be set in the host environment before starting a pod. It has no default password and does not print the configured password.
+
+```bash
+read -rsp "Litepod password: " LITEPOD_PASSWORD
+export LITEPOD_PASSWORD
+echo
+```
+
 - **Isolated Containers**: Each pod runs in its own isolated Docker container
 - **Network Segmentation**: Pods are isolated by default
 - **User Authentication**: Built-in authentication layer
